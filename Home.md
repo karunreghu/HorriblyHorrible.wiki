@@ -1,0 +1,2 @@
+Welcome to the HorriblyHorrible wiki!
+94c87502a8636e82ef59b0f5962e37f32ddfa745 checkin was made with spring skeleton for the Project.This includes web.xml and spring config xml under WEB-INF. With this restricting master branch here after. Merge to master branch must be done after code review and code review approval. Developers must create their own branch and work on them.
